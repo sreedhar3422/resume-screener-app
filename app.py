@@ -4,8 +4,8 @@ st.title('Resume Screener -5 Resumes')
 selected_count=0
 for person in resumes:
   if person['experience']>1 and 'Python' in person['skills']:
-    st.success(person['name'],' Selected')
+    st.success(person['name']+' Selected')
     selected_count+=1
   else:
-    st.error(person['name'],' Rejected')
+    st.error(person['name']+' Rejected')
 st.write('Total Selected',selected_count)
