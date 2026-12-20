@@ -5,9 +5,9 @@ selected_count=0
 for person in resumes:
   if person['experience']>1 and 'Python' in person['skills']:
     st.success(person['name']+' Selected')
-    st.write(f"AI Feedback {person['name']} has {person['experience']} years experience in {person['skills'], good fit for Python role.")
+    st.write(f"AI Feedback {person['name']} has {person['experience']} years experience in {person['skills']}, good fit for Python role.")
     selected_count+=1
   else:
     st.error(person['name']+' Rejected')
-    st.write(f"AI Feedback {person['name']} has {person['experience']} years experience in {person['skills'], not matching for Python requirement.")
+    st.write(f"AI Feedback {person['name']} has {person['experience']} years experience in {person['skills']}, not matching for Python requirement.")
 st.write('Total Selected',selected_count)
